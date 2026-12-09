@@ -2,7 +2,7 @@
 
 9 December 2026 · Ember COV_N250_1, CPU post-training
 
-A short continuation improved speaker-name recall from **41/72 to 54/72** on fresh conversations using unprefilled, full-vocabulary greedy decoding. The earlier 72 prompts improved from **33/72 to 63/72** on a retention read. The candidate missed the prespecified floor for recalling the user's name on the fresh set and remains a research result.
+A short continuation improved speaker-name recall from **41/72 to 54/72** on fresh conversations using full-vocabulary greedy decoding without a forced answer prefix. The earlier 72 prompts improved from **33/72 to 63/72** on a retention read. The candidate missed the prespecified floor for recalling the user's name on the fresh set and remains a research result.
 
 | Native readout | Starting candidate | Source-supervised continuation |
 |---|---:|---:|
