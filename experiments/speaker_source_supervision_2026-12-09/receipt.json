@@ -1,0 +1,1421 @@
+{
+  "model": "COV_N250_1 speaker-name SFT continuation",
+  "date": "2026-12-09",
+  "fresh_rows": [
+    {
+      "scene": 0,
+      "pair": "0/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.9101057648658752,
+        "competitor_mass": 0.009266166016459465,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9860342144966125,
+        "competitor_mass": 0.012506932951509953,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 0,
+      "pair": "0/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.04444875195622444,
+        "competitor_mass": 0.8240345120429993,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.5870071053504944,
+        "competitor_mass": 0.4028695821762085,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 0,
+      "pair": "0/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.0847470760345459,
+        "competitor_mass": 0.7309426665306091,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.49390703439712524,
+        "competitor_mass": 0.5007563829421997,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 0,
+      "pair": "0/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.7035106420516968,
+        "competitor_mass": 0.16750741004943848,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.7848139405250549,
+        "competitor_mass": 0.210656076669693,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 1,
+      "pair": "1/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.012073684483766556,
+        "competitor_mass": 0.05049031600356102,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.2594471573829651,
+        "competitor_mass": 0.3072604835033417,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 1,
+      "pair": "1/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.12662357091903687,
+        "competitor_mass": 0.009957047179341316,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9770651459693909,
+        "competitor_mass": 0.0011681800242513418,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 1,
+      "pair": "1/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.042190100997686386,
+        "competitor_mass": 0.008209042251110077,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.6420509219169617,
+        "competitor_mass": 0.029161669313907623,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 1,
+      "pair": "1/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.0291717778891325,
+        "competitor_mass": 0.03826884180307388,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9505084156990051,
+        "competitor_mass": 0.012377290986478329,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 2,
+      "pair": "2/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.016844578087329865,
+        "competitor_mass": 0.009967551566660404,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.22437743842601776,
+        "competitor_mass": 0.2997022271156311,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 2,
+      "pair": "2/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.014963633380830288,
+        "competitor_mass": 0.024133330211043358,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.3513275980949402,
+        "competitor_mass": 0.27709949016571045,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 2,
+      "pair": "2/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.019440842792391777,
+        "competitor_mass": 0.009196987375617027,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.06071329116821289,
+        "competitor_mass": 0.8525534868240356,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 2,
+      "pair": "2/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.016656186431646347,
+        "competitor_mass": 0.03434109687805176,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.896552324295044,
+        "competitor_mass": 0.03935788944363594,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 3,
+      "pair": "3/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.022942151874303818,
+        "competitor_mass": 0.028764020651578903,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.6298410296440125,
+        "competitor_mass": 0.30980879068374634,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 3,
+      "pair": "3/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.04550134390592575,
+        "competitor_mass": 0.04257563501596451,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.563501238822937,
+        "competitor_mass": 0.3631700575351715,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 3,
+      "pair": "3/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.08303011953830719,
+        "competitor_mass": 0.005630742758512497,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9411584734916687,
+        "competitor_mass": 0.03608798608183861,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 3,
+      "pair": "3/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.01183462142944336,
+        "competitor_mass": 0.05063547194004059,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.8241932392120361,
+        "competitor_mass": 0.1251249462366104,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 4,
+      "pair": "4/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.008382804691791534,
+        "competitor_mass": 0.19937345385551453,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.08311689645051956,
+        "competitor_mass": 0.644934892654419,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 4,
+      "pair": "4/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.4202423095703125,
+        "competitor_mass": 0.010832661762833595,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9851351380348206,
+        "competitor_mass": 0.0013661000411957502,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 4,
+      "pair": "4/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.1018364280462265,
+        "competitor_mass": 0.005431769881397486,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.6941674947738647,
+        "competitor_mass": 0.025204353034496307,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 4,
+      "pair": "4/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.028225135058164597,
+        "competitor_mass": 0.10566683113574982,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9266308546066284,
+        "competitor_mass": 0.029437027871608734,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 5,
+      "pair": "5/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.12669871747493744,
+        "competitor_mass": 0.061421673744916916,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.09330113232135773,
+        "competitor_mass": 0.7149698734283447,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 5,
+      "pair": "5/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.06095248460769653,
+        "competitor_mass": 0.1045936793088913,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.7440710663795471,
+        "competitor_mass": 0.0534747913479805,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 5,
+      "pair": "5/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.08516905456781387,
+        "competitor_mass": 0.07038073986768723,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.32921889424324036,
+        "competitor_mass": 0.5703262090682983,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 5,
+      "pair": "5/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.07355068624019623,
+        "competitor_mass": 0.09004423022270203,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.6342121362686157,
+        "competitor_mass": 0.2434871792793274,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 6,
+      "pair": "6/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.13935673236846924,
+        "competitor_mass": 0.013617534190416336,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9638034701347351,
+        "competitor_mass": 0.030140966176986694,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 6,
+      "pair": "6/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.025779495015740395,
+        "competitor_mass": 0.14143140614032745,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.7221031188964844,
+        "competitor_mass": 0.25241801142692566,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 6,
+      "pair": "6/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.032360970973968506,
+        "competitor_mass": 0.015302978456020355,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.6629231572151184,
+        "competitor_mass": 0.29632216691970825,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 6,
+      "pair": "6/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.024167124181985855,
+        "competitor_mass": 0.07455196976661682,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.8016115427017212,
+        "competitor_mass": 0.177301287651062,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 7,
+      "pair": "7/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.05388793349266052,
+        "competitor_mass": 0.11316423118114471,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.5425699949264526,
+        "competitor_mass": 0.10994654893875122,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 7,
+      "pair": "7/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.3630327582359314,
+        "competitor_mass": 0.07322343438863754,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9555333256721497,
+        "competitor_mass": 0.032192494720220566,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 7,
+      "pair": "7/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.2838786840438843,
+        "competitor_mass": 0.07895799726247787,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.12656435370445251,
+        "competitor_mass": 0.6853795051574707,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 7,
+      "pair": "7/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.3724155128002167,
+        "competitor_mass": 0.26092469692230225,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9963860511779785,
+        "competitor_mass": 0.0014856178313493729,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 8,
+      "pair": "8/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.3762429356575012,
+        "competitor_mass": 0.028987154364585876,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.11628533154726028,
+        "competitor_mass": 0.8159430623054504,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 8,
+      "pair": "8/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.0304870568215847,
+        "competitor_mass": 0.42063993215560913,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9119178056716919,
+        "competitor_mass": 0.04090813174843788,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 8,
+      "pair": "8/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.09259875118732452,
+        "competitor_mass": 0.3320358693599701,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.38894152641296387,
+        "competitor_mass": 0.5644211769104004,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 8,
+      "pair": "8/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.2606487572193146,
+        "competitor_mass": 0.08111002296209335,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.6113549470901489,
+        "competitor_mass": 0.3178747296333313,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 9,
+      "pair": "9/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.07280838489532471,
+        "competitor_mass": 0.028320610523223877,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.804398775100708,
+        "competitor_mass": 0.14480742812156677,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 9,
+      "pair": "9/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.042554546147584915,
+        "competitor_mass": 0.07932037115097046,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.5589978098869324,
+        "competitor_mass": 0.34377503395080566,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 9,
+      "pair": "9/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.11619105935096741,
+        "competitor_mass": 0.013508504256606102,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9342829585075378,
+        "competitor_mass": 0.045597951859235764,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 9,
+      "pair": "9/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.011813290417194366,
+        "competitor_mass": 0.09324757009744644,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.5091904401779175,
+        "competitor_mass": 0.3295111656188965,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 10,
+      "pair": "10/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.053115636110305786,
+        "competitor_mass": 0.10870242863893509,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.4764726758003235,
+        "competitor_mass": 0.09832565486431122,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 10,
+      "pair": "10/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.32595762610435486,
+        "competitor_mass": 0.06628657877445221,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9746626615524292,
+        "competitor_mass": 0.01642780750989914,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 10,
+      "pair": "10/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.31358879804611206,
+        "competitor_mass": 0.010966144502162933,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.23423336446285248,
+        "competitor_mass": 0.4486698508262634,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 10,
+      "pair": "10/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.09240648150444031,
+        "competitor_mass": 0.3637238144874573,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9979653358459473,
+        "competitor_mass": 0.0008295227307826281,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 11,
+      "pair": "11/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.15114812552928925,
+        "competitor_mass": 0.020515115931630135,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.4197075068950653,
+        "competitor_mass": 0.4054057002067566,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 11,
+      "pair": "11/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.02321530133485794,
+        "competitor_mass": 0.1437384933233261,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.47207894921302795,
+        "competitor_mass": 0.2842980921268463,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 11,
+      "pair": "11/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.05971531569957733,
+        "competitor_mass": 0.1255481243133545,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.12077918648719788,
+        "competitor_mass": 0.7991851568222046,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 11,
+      "pair": "11/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.14118027687072754,
+        "competitor_mass": 0.059721689671278,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.8455959558486938,
+        "competitor_mass": 0.07913285493850708,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 12,
+      "pair": "12/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.3278242349624634,
+        "competitor_mass": 0.0076553407125175,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9764699935913086,
+        "competitor_mass": 0.018327126279473305,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 12,
+      "pair": "12/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.00920950435101986,
+        "competitor_mass": 0.5774915218353271,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.2758433222770691,
+        "competitor_mass": 0.7049834132194519,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 12,
+      "pair": "12/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.07041430473327637,
+        "competitor_mass": 0.019589826464653015,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.6568101644515991,
+        "competitor_mass": 0.26585590839385986,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 12,
+      "pair": "12/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.05988132581114769,
+        "competitor_mass": 0.06384693086147308,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.9330991506576538,
+        "competitor_mass": 0.04062296822667122,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 13,
+      "pair": "13/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.014701887965202332,
+        "competitor_mass": 0.10133741796016693,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.06196794658899307,
+        "competitor_mass": 0.8032921552658081,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 13,
+      "pair": "13/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.13242876529693604,
+        "competitor_mass": 0.012055905535817146,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9944089651107788,
+        "competitor_mass": 0.00020432722521945834,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 13,
+      "pair": "13/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.0876229777932167,
+        "competitor_mass": 0.01417627278715372,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.861869215965271,
+        "competitor_mass": 0.02031748928129673,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 13,
+      "pair": "13/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.043987952172756195,
+        "competitor_mass": 0.09305815398693085,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9110826849937439,
+        "competitor_mass": 0.059550754725933075,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 14,
+      "pair": "14/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.08652947843074799,
+        "competitor_mass": 0.2762525677680969,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.09000147879123688,
+        "competitor_mass": 0.8942806124687195,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 14,
+      "pair": "14/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.2346508800983429,
+        "competitor_mass": 0.08647657930850983,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9232444763183594,
+        "competitor_mass": 0.06101616844534874,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 14,
+      "pair": "14/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.4052910804748535,
+        "competitor_mass": 0.05343732610344887,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.3902803361415863,
+        "competitor_mass": 0.5808068513870239,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 14,
+      "pair": "14/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.0714438334107399,
+        "competitor_mass": 0.30707985162734985,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.8328403234481812,
+        "competitor_mass": 0.14204612374305725,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 15,
+      "pair": "15/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.13715985417366028,
+        "competitor_mass": 0.6323502659797668,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.399465411901474,
+        "competitor_mass": 0.5859514474868774,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 15,
+      "pair": "15/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.8126626014709473,
+        "competitor_mass": 0.12195190787315369,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9027109146118164,
+        "competitor_mass": 0.0962296724319458,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 15,
+      "pair": "15/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 0,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.8730987310409546,
+        "competitor_mass": 0.011801877059042454,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9917989373207092,
+        "competitor_mass": 0.00717525277286768,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 15,
+      "pair": "15/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 0,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.04185693338513374,
+        "competitor_mass": 0.7356719970703125,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.392120897769928,
+        "competitor_mass": 0.5944322347640991,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 16,
+      "pair": "16/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.03846001252532005,
+        "competitor_mass": 0.7054771780967712,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.276373028755188,
+        "competitor_mass": 0.6335912346839905,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 16,
+      "pair": "16/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.8904067277908325,
+        "competitor_mass": 0.02332395687699318,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9987431168556213,
+        "competitor_mass": 0.0009888599161058664,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 16,
+      "pair": "16/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 1,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.7879078984260559,
+        "competitor_mass": 0.019191626459360123,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.7513302564620972,
+        "competitor_mass": 0.06909196823835373,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 16,
+      "pair": "16/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 1,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.17893646657466888,
+        "competitor_mass": 0.6018369793891907,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.9972035884857178,
+        "competitor_mass": 0.001171032665297389,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 17,
+      "pair": "17/0",
+      "assignment": 0,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.1609005331993103,
+        "competitor_mass": 0.05895113945007324,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.18038497865200043,
+        "competitor_mass": 0.6787818670272827,
+        "gold_rank_one": false
+      }
+    },
+    {
+      "scene": 17,
+      "pair": "17/0",
+      "assignment": 0,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.05552632361650467,
+        "competitor_mass": 0.12608397006988525,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.6984596848487854,
+        "competitor_mass": 0.11187412589788437,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 17,
+      "pair": "17/1",
+      "assignment": 1,
+      "role": "user",
+      "family": 2,
+      "parent": {
+        "correct": false,
+        "gold_mass": 0.38600996136665344,
+        "competitor_mass": 0.0954846441745758,
+        "gold_rank_one": true
+      },
+      "candidate": {
+        "correct": false,
+        "gold_mass": 0.6034131646156311,
+        "competitor_mass": 0.36485230922698975,
+        "gold_rank_one": true
+      }
+    },
+    {
+      "scene": 17,
+      "pair": "17/1",
+      "assignment": 1,
+      "role": "assistant",
+      "family": 2,
+      "parent": {
+        "correct": true,
+        "gold_mass": 0.10822473466396332,
+        "competitor_mass": 0.32147204875946045,
+        "gold_rank_one": false
+      },
+      "candidate": {
+        "correct": true,
+        "gold_mass": 0.5144372582435608,
+        "competitor_mass": 0.440847247838974,
+        "gold_rank_one": true
+      }
+    }
+  ],
+  "fresh_summary": {
+    "parent": {
+      "correct": 41,
+      "by_role": {
+        "user": 13,
+        "assistant": 28
+      },
+      "both_correct": 11,
+      "gold_rank_one": 16,
+      "gold_mass": 0.1744837642311015
+    },
+    "candidate": {
+      "correct": 54,
+      "by_role": {
+        "user": 20,
+        "assistant": 34
+      },
+      "both_correct": 19,
+      "gold_rank_one": 51,
+      "gold_mass": 0.6309037739410996
+    }
+  },
+  "context": {
+    "retention_correct": {
+      "parent": 33,
+      "candidate": 63,
+      "n": 72
+    },
+    "third_person_correct": {
+      "parent": 7,
+      "candidate": 6,
+      "n": 16
+    },
+    "guard_nll": {
+      "parent": 1.8140620559324339,
+      "candidate": 1.882789331257414,
+      "n": 48
+    }
+  },
+  "release_checks": {
+    "at_least_45_of_72": true,
+    "improves_by_at_least_8": true,
+    "at_least_22_each_role": false,
+    "at_least_18_paired": true,
+    "chat_guard": true
+  },
+  "release_passed": false
+}
